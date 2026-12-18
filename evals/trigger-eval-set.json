@@ -1,0 +1,58 @@
+[
+  {
+    "query": "我们在 Python 里需要做跨进程文件锁，调研一下社区有哪些轻量成熟的现成方案，还是自己用 fcntl 封装？",
+    "should_trigger": true
+  },
+  {
+    "query": "我想引入一个 TypeScript 运行时校验库，帮我做一下 zod、valibot 和 arktype 的技术选型对比，评估维护活性和体积风险",
+    "should_trigger": true
+  },
+  {
+    "query": "刚才顺手写了一个内存 LRU 缓存，你帮我做一下 prior-art 事后审计，看看开源社区有没有更稳健的现有实现，别沉没成本",
+    "should_trigger": true
+  },
+  {
+    "query": "开发 CLI 终端输出彩色和表格，有没有现成好用的 Go 语言库？找 2-3 个主流候选做一下成熟度体检",
+    "should_trigger": true
+  },
+  {
+    "query": "前端需要支持虚拟滚动，帮我调研一下主流方案和最佳实践，给出 Adopt / Wrap / Port / Build 裁决",
+    "should_trigger": true
+  },
+  {
+    "query": "准备手写一个 HTTP 重试退避组件，先做下方案调研和先验经验排查，看看标准库或现有依赖里是否已经覆盖",
+    "should_trigger": true
+  },
+  {
+    "query": "这个方案草稿里引入了 3 个冷门 GitHub 仓库，帮我全面体检一下这些依赖的维护状态、License 和安全风险",
+    "should_trigger": true
+  },
+  {
+    "query": "调研一下 Rust 下做分布式唯一 ID 生成的业界成熟轮子，对比雪花算法衍生库的优缺点",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我把这个已有的排序算法优化一下，提高递归执行效率",
+    "should_trigger": false
+  },
+  {
+    "query": "查一下当前安装的 fastapi 0.110 版本中 Depends 的源码实现和用法",
+    "should_trigger": false
+  },
+  {
+    "query": "用 md-review 审查一下 docs/architecture/storage.md 这份技术方案",
+    "should_trigger": false
+  },
+  {
+    "query": "帮我写一组单元测试覆盖 payment_service.py 的边界异常分支",
+    "should_trigger": false
+  },
+  {
+    "query": "启动本地 Docker 容器并检查 Postgres 端口是否正常监听",
+    "should_trigger": false
+  },
+  {
+    "query": "将这段英文技术文档翻译为地道的简体中文",
+    "should_trigger": false
+  }
+]
