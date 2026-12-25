@@ -5,9 +5,9 @@
 技术方案侦察、多源交叉验证、依赖客观体检与采纳裁决技能。
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/viggo-pod/prior-art)
-[![Skills](https://skills.sh/b/viggo-pod/prior-art)](https://skills.sh/viggo-pod/prior-art/prior-art)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/viggo-pod/prior-art/pulls)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/cycliclab/prior-art)
+[![Skills](https://skills.sh/b/cycliclab/prior-art)](https://skills.sh/cycliclab/prior-art/prior-art)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/cycliclab/prior-art/pulls)
 
 **[简体中文](README-zh.md) · [English](README.md)**
 
